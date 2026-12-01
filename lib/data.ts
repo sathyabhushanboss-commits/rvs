@@ -414,3 +414,32 @@ export const FAQS = [
     a: "All our chauffeurs go through background and licence verification, and are trained in defensive driving and courteous customer service.",
   },
 ];
+
+// Bengaluru service areas — rendered in the footer for local SEO.
+export const BENGALURU_AREAS = [
+  "Koramangala", "Indiranagar", "Whitefield", "Electronic City", "HSR Layout", "BTM Layout", "Jayanagar", "JP Nagar",
+  "Marathahalli", "Bellandur", "Sarjapur Road", "Hebbal", "Yelahanka", "Malleshwaram", "Rajajinagar", "Basavanagudi",
+  "Banashankari", "Bannerghatta Road", "MG Road", "Brigade Road", "Richmond Town", "Shivajinagar", "Frazer Town", "Ulsoor",
+  "Domlur", "HAL Airport Road", "Old Airport Road", "CV Raman Nagar", "KR Puram", "Mahadevapura", "Brookefield", "ITPL",
+  "Kadugodi", "Hoodi", "Varthur", "Panathur", "Kadubeesanahalli", "Munnekollal", "Kundalahalli", "AECS Layout",
+  "Hosur Road", "Bommanahalli", "Hongasandra", "Begur", "Hulimavu", "Arekere", "Kudlu Gate", "Singasandra",
+  "Silk Board", "Madiwala", "Ejipura", "Viveknagar", "Wilson Garden", "Shanti Nagar", "Lalbagh", "Sudhama Nagar",
+  "Chamarajpet", "Gandhi Bazaar", "Girinagar", "Hanumanthanagar", "Kumaraswamy Layout", "Padmanabhanagar", "Uttarahalli", "Kanakapura Road",
+  "Konanakunte", "Thalaghattapura", "Anjanapura", "Gottigere", "Basavanapura", "Jigani", "Chandapura", "Attibele",
+  "Bommasandra", "Hebbagodi", "Neeladri Nagar", "Doddathoguru", "Kengeri", "RR Nagar", "Rajarajeshwari Nagar", "Nagarbhavi",
+  "Vijayanagar", "Chandra Layout", "Basaveshwara Nagar", "Mahalakshmi Layout", "Nandini Layout", "Peenya", "Jalahalli", "Yeshwanthpur",
+  "Mathikere", "Sadashivanagar", "Dollars Colony", "RT Nagar", "Ganganagar", "Sanjay Nagar", "Vidyaranyapura", "Jakkur",
+  "Thanisandra", "Nagawara", "HBR Layout", "Kalyan Nagar", "Kammanahalli", "Banaswadi", "Ramamurthy Nagar", "Horamavu",
+  "Hennur", "Kothanur", "Hegde Nagar", "Byrathi", "Kalkere", "Hormavu Agara", "Lingarajapuram", "Cox Town",
+  "Cooke Town", "Richards Town", "Benson Town", "Vasanth Nagar", "Cunningham Road", "Lavelle Road", "Residency Road", "Infantry Road",
+  "Cubbon Park", "Majestic", "Gandhinagar", "Seshadripuram", "Kumara Park", "Vyalikaval", "Srirampura", "Prakash Nagar",
+  "Magadi Road", "Hampi Nagar", "Govindarajanagar", "Kamakshipalya", "Sunkadakatte", "Herohalli", "Ullal", "Jnana Bharathi",
+  "Mysore Road", "Bapuji Nagar", "Deepanjali Nagar", "Hosakerehalli", "Kathriguppe", "Banashankari 3rd Stage", "Ittamadu", "Srinagar",
+  "Yelachenahalli", "Puttenahalli", "Sarakki", "Bilekahalli", "Mico Layout", "Devarachikkanahalli", "Akshayanagar", "Hosa Road",
+  "Parappana Agrahara", "Kasavanahalli", "Haralur", "Dommasandra", "Carmelaram", "Doddakannelli", "Kaikondrahalli", "Ambalipura",
+  "Agara", "Ibblur", "Devarabeesanahalli", "Outer Ring Road", "Kodathi", "Garudacharpalya", "Doddanekundi", "Thubarahalli",
+  "Siddapura Whitefield", "Ramagondanahalli", "Channasandra", "Budigere Cross", "Hoskote", "Avalahalli", "Medahalli", "Bidarahalli",
+  "Devanahalli", "Kempegowda Airport", "Bagalur", "Chikkajala", "Kogilu", "Sahakara Nagar", "Amruthahalli", "Kodigehalli",
+  "Bhoopasandra", "Dasarahalli", "Chikkabanavara", "Nelamangala", "Tumkur Road", "Bellary Road", "Doddaballapur Road", "Rajanukunte",
+  "Hesaraghatta", "Abbigere", "Shettihalli", "Bagalagunte", "T Dasarahalli", "Nagasandra", "Madanayakanahalli", "Anekal",
+];

@@ -27,6 +27,7 @@ import {
   X,
 } from "lucide-react";
 import {
+  BENGALURU_AREAS,
   COMPANY,
   NAV,
   POLICY_LINKS,
@@ -349,12 +350,26 @@ export function Footer() {
             </div>
           </div>
         </div>
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs md:flex-row">
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <h3 className="text-sm font-bold uppercase tracking-widest text-white">Cab Service Areas in Bengaluru</h3>
+          <p className="mt-4 text-xs leading-6 text-white/50">
+            {BENGALURU_AREAS.map((area, i) => (
+              <span key={area}>
+                Cabs in {area}
+                {i < BENGALURU_AREAS.length - 1 && <span aria-hidden="true"> · </span>}
+              </span>
+            ))}
+          </p>
+        </div>
+        <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-center text-xs md:flex-row md:text-left">
           <p>
             © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
           </p>
           <p className="flex items-center gap-1.5">Secure payments by Razorpay · UPI · Cards · Net banking</p>
         </div>
+        <p className="mt-4 text-center text-xs text-white/50">
+          Designed, Developed and Maintained by <span className="font-semibold text-white/80">Sathya Enterprises</span>
+        </p>
       </div>
     </footer>
   );
